@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Snake | Neon Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-glow"></div>
+
+<header class="navbar">
+  <div class="logo">🐍 CYBER<span>SNAKE</span></div>
+  <div class="nav-label">NEON ARCADE <span class="online-dot"></span></div>
+</header>
+
+<main class="main-container">
+
+  <section class="hero">
+    <div class="hero-badge">⚡ CLASSIC GAME REIMAGINED</div>
+    <h1>CYBER <span>SNAKE</span></h1>
+    <p>Eat. Grow. Survive. Become the ultimate neon legend.</p>
+  </section>
+
+  <section class="game-layout">
+
+    <div class="game-card">
+
+      <div class="game-top">
+        <div>
+          <span class="small-label">CURRENT SCORE</span>
+          <h2 id="score">0000</h2>
+        </div>
+        <div>
+          <span class="small-label">HIGH SCORE</span>
+          <h2 id="highScore" class="purple">0000</h2>
+        </div>
+        <div>
+          <span class="small-label">LEVEL</span>
+          <h2 id="level" class="yellow">01</h2>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-content">
+            <div id="overlayIcon" class="overlay-icon">🐍</div>
+            <h2 id="overlayTitle">READY TO PLAY?</h2>
+            <p id="overlayText">Enter the neon arena and beat your high score.</p>
+            <button id="startBtn" class="main-btn">▶ START GAME</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-bottom">
+        <span>🟢 <span id="status">SYSTEM READY</span></span>
+        <span>WASD / ARROWS</span>
+      </div>
+
+      <div class="mobile-controls">
+        <button data-dir="up">▲</button>
+        <div>
+          <button data-dir="left">◀</button>
+          <button data-dir="down">▼</button>
+          <button data-dir="right">▶</button>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="sidebar">
+
+      <div class="info-card">
+        <h3>🎮 GAME CONTROL</h3>
+        <button id="pauseBtn" class="control-btn">⏸ PAUSE GAME</button>
+        <button id="restartBtn" class="control-btn">🔄 RESTART</button>
+
+        <label for="difficulty">GAME DIFFICULTY</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+
+        <button id="soundBtn" class="control-btn">🔊 SOUND ON</button>
+      </div>
+
+      <div class="info-card">
+        <h3>📡 HOW TO PLAY</h3>
+        <div class="instruction"><span>↑</span> Move Up</div>
+        <div class="instruction"><span>↓</span> Move Down</div>
+        <div class="instruction"><span>←</span> Move Left</div>
+        <div class="instruction"><span>→</span> Move Right</div>
+        <div class="instruction"><span>SPACE</span> Pause / Resume</div>
+        <p class="tip">Collect neon energy orbs. Avoid walls and your own tail!</p>
+      </div>
+
+      <div class="info-card achievement">
+        <h3>🏆 YOUR MISSION</h3>
+        <p>Collect food to grow your snake and increase your score.</p>
+        <div class="mission-progress">
+          <div id="missionBar"></div>
+        </div>
+        <small id="missionText">0 / 10 food collected</small>
+      </div>
+
+    </aside>
+  </section>
+
+  <footer>
+    <div>CYBER SNAKE <span>© 2026</span></div>
+    <p>Designed & Developed with HTML • CSS • JavaScript</p>
+    <small>PRESS SPACE TO PAUSE</small>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
